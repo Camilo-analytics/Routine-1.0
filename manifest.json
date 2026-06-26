@@ -1,0 +1,32 @@
+{
+  "name": "Rutina 5 días",
+  "short_name": "Rutina",
+  "description": "Rutina de entrenamiento 5 días con edición, checks semanales, cardio y avatar evolutivo.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F3E4CF",
+  "theme_color": "#5A351F",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "bison-icon-180-v4.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "bison-icon-192-v4.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "bison-icon-512-v4.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
